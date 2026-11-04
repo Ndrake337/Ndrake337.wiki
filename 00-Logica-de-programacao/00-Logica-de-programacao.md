@@ -1,5 +1,7 @@
 # Lógica de programação
 
+**Fundamentos**
+
 ## O que é Lógica?
 
 * Origem na palavra grega **“logos”**, que significa razão, argumentação ou fala.
@@ -113,3 +115,5 @@ Linguagens de programação existem para permitir que seres humanos se comunique
 ### Tipagem Forte vs. Fraca (Eixo vertical):
 - Forte: linguagens com restrições rígidas de conversão entre tipos (ex: Python, Java, Haskell).
 - Fraca: linguagens que permitem conversões implícitas e permissivas, mesmo entre tipos incompatíveis (ex: JavaScript, C, BASIC).
+
+Próximo: [FastAPI](../037-FastAPI/037-FastAPI)
